@@ -1,0 +1,35 @@
+{
+  "name": "playwright-ecommerce-framework",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright automation framework for an e-commerce web app (SauceDemo), built with Page Object Model, data-driven testing, fixtures, and CI/CD via GitHub Actions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:edge": "npx playwright test --project=edge",
+    "test:login": "npx playwright test tests/login.spec.js",
+    "test:inventory": "npx playwright test tests/inventory.spec.js",
+    "test:cart": "npx playwright test tests/cart.spec.js",
+    "test:checkout": "npx playwright test tests/checkout.spec.js",
+    "test:e2e": "npx playwright test tests/endToEnd.spec.js",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report reports/html-report",
+    "install:browsers": "npx playwright install --with-deps"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "qa",
+    "javascript",
+    "page-object-model"
+  ],
+  "author": "Raj",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}

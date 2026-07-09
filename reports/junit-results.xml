@@ -1,0 +1,764 @@
+<testsuites id="" name="" tests="69" failures="0" skipped="0" errors="2" time="266.02170499999994">
+<testsuite name="cart.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="chromium" tests="5" failures="0" skipped="0" time="30.293" errors="0">
+<testcase name="Cart › cart displays previously added items @smoke" classname="cart.spec.js" time="7.369">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:30:52.631Z - Navigating to login page
+[STEP]  2026-07-09T01:30:55.139Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:30:56.681Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:30:57.381Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:30:57.609Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › each cart item has a quantity of 1 by default" classname="cart.spec.js" time="7.513">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:30:52.636Z - Navigating to login page
+[STEP]  2026-07-09T01:30:55.151Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:30:56.841Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:30:57.597Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:30:57.976Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › remove an item from the cart" classname="cart.spec.js" time="5.326">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:00.642Z - Navigating to login page
+[STEP]  2026-07-09T01:31:01.807Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:02.590Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:03.109Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:03.183Z - Navigating to cart
+[STEP]  2026-07-09T01:31:03.270Z - Removing item from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › continue shopping returns to the inventory page" classname="cart.spec.js" time="6.179">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:00.787Z - Navigating to login page
+[STEP]  2026-07-09T01:31:01.906Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:03.633Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:03.726Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:03.785Z - Navigating to cart
+[STEP]  2026-07-09T01:31:03.854Z - Continuing shopping
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › checkout button navigates to checkout step one" classname="cart.spec.js" time="3.906">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:05.816Z - Navigating to login page
+[STEP]  2026-07-09T01:31:06.878Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:07.488Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:07.633Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:07.785Z - Navigating to cart
+[STEP]  2026-07-09T01:31:07.881Z - Proceeding to checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="chromium" tests="4" failures="0" skipped="0" time="21.052" errors="0">
+<testcase name="Checkout › fill customer details and continue to overview @smoke" classname="checkout.spec.js" time="6.503">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:06.823Z - Navigating to login page
+[STEP]  2026-07-09T01:31:08.265Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:09.547Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:09.622Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:09.753Z - Navigating to cart
+[STEP]  2026-07-09T01:31:09.872Z - Proceeding to checkout
+[STEP]  2026-07-09T01:31:10.282Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:31:10.632Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › missing first name blocks checkout with an error" classname="checkout.spec.js" time="4.106">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:10.370Z - Navigating to login page
+[STEP]  2026-07-09T01:31:11.233Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:11.754Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:11.874Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:11.924Z - Navigating to cart
+[STEP]  2026-07-09T01:31:12.046Z - Proceeding to checkout
+[STEP]  2026-07-09T01:31:12.112Z - Filling checkout details for  Kumar
+[STEP]  2026-07-09T01:31:12.288Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › order summary shows correct items and consistent totals" classname="checkout.spec.js" time="5.976">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:13.228Z - Navigating to login page
+[STEP]  2026-07-09T01:31:14.512Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:15.425Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:15.546Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:15.613Z - Navigating to cart
+[STEP]  2026-07-09T01:31:15.740Z - Proceeding to checkout
+[STEP]  2026-07-09T01:31:15.862Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:31:16.629Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › complete checkout shows confirmation message" classname="checkout.spec.js" time="4.467">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:14.876Z - Navigating to login page
+[STEP]  2026-07-09T01:31:15.972Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:16.472Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:16.542Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:16.830Z - Navigating to cart
+[STEP]  2026-07-09T01:31:16.929Z - Proceeding to checkout
+[STEP]  2026-07-09T01:31:17.016Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:31:17.125Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:31:17.237Z - Finishing checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="endToEnd.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.545" errors="0">
+<testcase name="End-to-End purchase flow › login, add multiple products, checkout, verify success, logout @e2e @smoke" classname="endToEnd.spec.js" time="5.545">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:19.307Z - Navigating to login page
+[STEP]  2026-07-09T01:31:20.166Z - Logging in with username: "standard_user"
+[PASS]  2026-07-09T01:31:20.787Z - Logged in successfully
+[STEP]  2026-07-09T01:31:20.787Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:20.848Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:31:20.902Z - Adding product to cart: Sauce Labs Bolt T-Shirt
+[PASS]  2026-07-09T01:31:20.968Z - Added 3 products to cart
+[STEP]  2026-07-09T01:31:20.968Z - Navigating to cart
+[STEP]  2026-07-09T01:31:21.131Z - Proceeding to checkout
+[STEP]  2026-07-09T01:31:21.198Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:31:21.312Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:31:21.461Z - Finishing checkout
+[PASS]  2026-07-09T01:31:21.615Z - Order completed successfully
+[STEP]  2026-07-09T01:31:21.778Z - Logging out
+[PASS]  2026-07-09T01:31:22.919Z - Logged out successfully
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="inventory.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="chromium" tests="8" failures="0" skipped="0" time="51.338" errors="0">
+<testcase name="Inventory › product list is displayed with expected items @smoke" classname="inventory.spec.js" time="4.753">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:19.633Z - Navigating to login page
+[STEP]  2026-07-09T01:31:20.678Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name A to Z" classname="inventory.spec.js" time="4.471">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:24.906Z - Navigating to login page
+[STEP]  2026-07-09T01:31:25.963Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:27.276Z - Sorting products by: az
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name Z to A" classname="inventory.spec.js" time="4.339">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:25.162Z - Navigating to login page
+[STEP]  2026-07-09T01:31:26.181Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:26.657Z - Sorting products by: za
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price low to high" classname="inventory.spec.js" time="7.468">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:29.313Z - Navigating to login page
+[STEP]  2026-07-09T01:31:31.878Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:32.911Z - Sorting products by: lohi
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price high to low" classname="inventory.spec.js" time="8.735">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:29.652Z - Navigating to login page
+[STEP]  2026-07-09T01:31:31.908Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:32.458Z - Sorting products by: hilo
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add a product to the cart updates the cart badge" classname="inventory.spec.js" time="9.535">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:36.641Z - Navigating to login page
+[STEP]  2026-07-09T01:31:42.003Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:43.721Z - Adding product to cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add multiple products to the cart updates badge count" classname="inventory.spec.js" time="7.706">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:38.462Z - Navigating to login page
+[STEP]  2026-07-09T01:31:42.286Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:42.848Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:42.909Z - Adding product to cart: Sauce Labs Bike Light
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › remove a product from the cart via inventory page" classname="inventory.spec.js" time="4.331">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:47.032Z - Navigating to login page
+[STEP]  2026-07-09T01:31:47.942Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:31:49.097Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:31:49.180Z - Removing product from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="chromium" tests="5" failures="0" skipped="0" time="18.444" errors="0">
+<testcase name="Login › valid login navigates to the inventory page @smoke" classname="login.spec.js" time="4.076">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:47.176Z - Navigating to login page
+[STEP]  2026-07-09T01:31:48.196Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › invalid login shows an error message" classname="login.spec.js" time="5.223">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:51.253Z - Navigating to login page
+[STEP]  2026-07-09T01:31:52.440Z - Logging in with username: "invalid_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › locked out user cannot log in" classname="login.spec.js" time="3.037">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:50.966Z - Navigating to login page
+[STEP]  2026-07-09T01:31:52.011Z - Logging in with username: "locked_out_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty username shows required error" classname="login.spec.js" time="2.971">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:54.112Z - Navigating to login page
+[STEP]  2026-07-09T01:31:55.040Z - Logging in with username: ""
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty password shows required error" classname="login.spec.js" time="3.137">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:31:56.145Z - Navigating to login page
+[STEP]  2026-07-09T01:31:57.124Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="cart.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="firefox" tests="5" failures="0" skipped="0" time="67.369" errors="0">
+<testcase name="Cart › cart displays previously added items @smoke" classname="cart.spec.js" time="29.761">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:08.071Z - Navigating to login page
+[STEP]  2026-07-09T01:32:18.454Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:32:23.451Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:32:23.955Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:32:24.111Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › each cart item has a quantity of 1 by default" classname="cart.spec.js" time="12.368">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:09.262Z - Navigating to login page
+[STEP]  2026-07-09T01:32:14.317Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:32:15.649Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:32:15.906Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:32:16.325Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › remove an item from the cart" classname="cart.spec.js" time="5.5">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:18.789Z - Navigating to login page
+[STEP]  2026-07-09T01:32:20.925Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:32:21.590Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:32:21.889Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:32:22.070Z - Navigating to cart
+[STEP]  2026-07-09T01:32:22.211Z - Removing item from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › continue shopping returns to the inventory page" classname="cart.spec.js" time="8.024">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:24.840Z - Navigating to login page
+[STEP]  2026-07-09T01:32:28.734Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:32:29.381Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:32:29.750Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:32:29.902Z - Navigating to cart
+[STEP]  2026-07-09T01:32:30.055Z - Continuing shopping
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › checkout button navigates to checkout step one" classname="cart.spec.js" time="11.716">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:32.690Z - Navigating to login page
+[STEP]  2026-07-09T01:32:41.117Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:32:41.893Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:32:42.246Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:32:42.407Z - Navigating to cart
+[STEP]  2026-07-09T01:32:42.588Z - Proceeding to checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="firefox" tests="4" failures="0" skipped="0" time="80.426" errors="2">
+<testcase name="Checkout › fill customer details and continue to overview @smoke" classname="checkout.spec.js" time="22.666">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:34.704Z - Navigating to login page
+
+[[ATTACHMENT|..\test-results\checkout-Checkout-fill-cus-477d3--continue-to-overview-smoke-firefox\video.webm]]
+
+[[ATTACHMENT|..\test-results\checkout-Checkout-fill-cus-477d3--continue-to-overview-smoke-firefox\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [firefox] › checkout.spec.js:13:3 › Checkout › fill customer details and continue to overview @smoke 
+
+    TimeoutError: page.goto: Timeout 15000ms exceeded.
+    Call log:
+      - navigating to "https://www.saucedemo.com/", waiting until "load"
+
+
+       at ..\pages\LoginPage.js:20
+
+      18 |   async goto() {
+      19 |     Logger.step('Navigating to login page');
+    > 20 |     await this.page.goto('/');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async login(username, password) {
+        at LoginPage.goto (E:\New Folder\playwright-ecommerce-framework\pages\LoginPage.js:20:21)
+        at Object.loggedInPage (E:\New Folder\playwright-ecommerce-framework\fixtures\testFixture.js:46:21)
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\checkout-Checkout-fill-cus-477d3--continue-to-overview-smoke-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\checkout-Checkout-fill-cus-477d3--continue-to-overview-smoke-firefox\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Checkout › missing first name blocks checkout with an error" classname="checkout.spec.js" time="19.292">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:32:45.418Z - Navigating to login page
+
+[[ATTACHMENT|..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\video.webm]]
+
+[[ATTACHMENT|..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [firefox] › checkout.spec.js:22:3 › Checkout › missing first name blocks checkout with an error ──
+
+    TimeoutError: page.goto: Timeout 15000ms exceeded.
+    Call log:
+      - navigating to "https://www.saucedemo.com/", waiting until "load"
+
+
+       at ..\pages\LoginPage.js:20
+
+      18 |   async goto() {
+      19 |     Logger.step('Navigating to login page');
+    > 20 |     await this.page.goto('/');
+         |                     ^
+      21 |   }
+      22 |
+      23 |   async login(username, password) {
+        at LoginPage.goto (E:\New Folder\playwright-ecommerce-framework\pages\LoginPage.js:20:21)
+        at Object.loggedInPage (E:\New Folder\playwright-ecommerce-framework\fixtures\testFixture.js:46:21)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\checkout-Checkout-missing--5a053-ocks-checkout-with-an-error-firefox\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Checkout › order summary shows correct items and consistent totals" classname="checkout.spec.js" time="11.004">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:05.881Z - Navigating to login page
+[STEP]  2026-07-09T01:33:09.599Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:10.418Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:33:10.939Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:33:11.092Z - Navigating to cart
+[STEP]  2026-07-09T01:33:11.260Z - Proceeding to checkout
+[STEP]  2026-07-09T01:33:11.420Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:33:11.682Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › complete checkout shows confirmation message" classname="checkout.spec.js" time="27.464">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:17.981Z - Navigating to login page
+[STEP]  2026-07-09T01:33:29.308Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:33.242Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:33:33.698Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:33:37.644Z - Navigating to cart
+[STEP]  2026-07-09T01:33:37.819Z - Proceeding to checkout
+[STEP]  2026-07-09T01:33:37.984Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:33:38.154Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:33:38.320Z - Finishing checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="endToEnd.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="firefox" tests="1" failures="0" skipped="0" time="10.059" errors="0">
+<testcase name="End-to-End purchase flow › login, add multiple products, checkout, verify success, logout @e2e @smoke" classname="endToEnd.spec.js" time="10.059">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:15.450Z - Navigating to login page
+[STEP]  2026-07-09T01:33:18.097Z - Logging in with username: "standard_user"
+[PASS]  2026-07-09T01:33:19.113Z - Logged in successfully
+[STEP]  2026-07-09T01:33:19.113Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:33:19.515Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:33:19.710Z - Adding product to cart: Sauce Labs Bolt T-Shirt
+[PASS]  2026-07-09T01:33:19.912Z - Added 3 products to cart
+[STEP]  2026-07-09T01:33:19.912Z - Navigating to cart
+[STEP]  2026-07-09T01:33:20.247Z - Proceeding to checkout
+[STEP]  2026-07-09T01:33:20.385Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:33:20.633Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:33:21.002Z - Finishing checkout
+[PASS]  2026-07-09T01:33:21.243Z - Order completed successfully
+[STEP]  2026-07-09T01:33:21.595Z - Logging out
+[PASS]  2026-07-09T01:33:22.460Z - Logged out successfully
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="inventory.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="firefox" tests="8" failures="0" skipped="0" time="53.314" errors="0">
+<testcase name="Inventory › product list is displayed with expected items @smoke" classname="inventory.spec.js" time="4.481">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:24.462Z - Navigating to login page
+[STEP]  2026-07-09T01:33:26.239Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name A to Z" classname="inventory.spec.js" time="4.586">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:29.181Z - Navigating to login page
+[STEP]  2026-07-09T01:33:30.751Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:31.565Z - Sorting products by: az
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name Z to A" classname="inventory.spec.js" time="4.492">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:34.127Z - Navigating to login page
+[STEP]  2026-07-09T01:33:35.671Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:36.493Z - Sorting products by: za
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price low to high" classname="inventory.spec.js" time="5.218">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:39.205Z - Navigating to login page
+[STEP]  2026-07-09T01:33:40.992Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:41.786Z - Sorting products by: lohi
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price high to low" classname="inventory.spec.js" time="10.836">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:41.437Z - Navigating to login page
+[STEP]  2026-07-09T01:33:43.663Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:49.626Z - Sorting products by: hilo
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add a product to the cart updates the cart badge" classname="inventory.spec.js" time="6.092">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:44.277Z - Navigating to login page
+[STEP]  2026-07-09T01:33:47.392Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:48.165Z - Adding product to cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add multiple products to the cart updates badge count" classname="inventory.spec.js" time="4.894">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:50.765Z - Navigating to login page
+[STEP]  2026-07-09T01:33:52.491Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:33:53.264Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:33:53.467Z - Adding product to cart: Sauce Labs Bike Light
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › remove a product from the cart via inventory page" classname="inventory.spec.js" time="12.715">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:52.988Z - Navigating to login page
+[STEP]  2026-07-09T01:33:57.967Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:02.870Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:03.267Z - Removing product from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="firefox" tests="5" failures="0" skipped="0" time="34.045" errors="0">
+<testcase name="Login › valid login navigates to the inventory page @smoke" classname="login.spec.js" time="7.911">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:33:55.888Z - Navigating to login page
+[STEP]  2026-07-09T01:34:00.329Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › invalid login shows an error message" classname="login.spec.js" time="11.768">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:04.421Z - Navigating to login page
+[STEP]  2026-07-09T01:34:06.802Z - Logging in with username: "invalid_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › locked out user cannot log in" classname="login.spec.js" time="6.477">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:06.338Z - Navigating to login page
+[STEP]  2026-07-09T01:34:09.847Z - Logging in with username: "locked_out_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty username shows required error" classname="login.spec.js" time="3.827">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:11.660Z - Navigating to login page
+[STEP]  2026-07-09T01:34:13.833Z - Logging in with username: ""
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty password shows required error" classname="login.spec.js" time="4.062">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:16.045Z - Navigating to login page
+[STEP]  2026-07-09T01:34:17.626Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="cart.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="edge" tests="5" failures="0" skipped="0" time="27.584" errors="0">
+<testcase name="Cart › cart displays previously added items @smoke" classname="cart.spec.js" time="5.47">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:23.758Z - Navigating to login page
+[STEP]  2026-07-09T01:34:24.899Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:25.444Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:25.551Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:25.630Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › each cart item has a quantity of 1 by default" classname="cart.spec.js" time="5.515">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:27.636Z - Navigating to login page
+[STEP]  2026-07-09T01:34:29.253Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:29.933Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:30.183Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:30.249Z - Navigating to cart
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › remove an item from the cart" classname="cart.spec.js" time="5.252">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:29.088Z - Navigating to login page
+[STEP]  2026-07-09T01:34:30.839Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:31.541Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:31.613Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:31.700Z - Navigating to cart
+[STEP]  2026-07-09T01:34:31.788Z - Removing item from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › continue shopping returns to the inventory page" classname="cart.spec.js" time="5.674">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:32.693Z - Navigating to login page
+[STEP]  2026-07-09T01:34:34.244Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:34.941Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:35.015Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:35.094Z - Navigating to cart
+[STEP]  2026-07-09T01:34:35.175Z - Continuing shopping
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart › checkout button navigates to checkout step one" classname="cart.spec.js" time="5.673">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:34.789Z - Navigating to login page
+[STEP]  2026-07-09T01:34:37.120Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:37.742Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:37.828Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:37.931Z - Navigating to cart
+[STEP]  2026-07-09T01:34:38.055Z - Proceeding to checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="edge" tests="4" failures="0" skipped="0" time="15.901" errors="0">
+<testcase name="Checkout › fill customer details and continue to overview @smoke" classname="checkout.spec.js" time="3.596">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:38.927Z - Navigating to login page
+[STEP]  2026-07-09T01:34:39.766Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:40.467Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:40.626Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:40.701Z - Navigating to cart
+[STEP]  2026-07-09T01:34:40.822Z - Proceeding to checkout
+[STEP]  2026-07-09T01:34:40.938Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:34:41.081Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › missing first name blocks checkout with an error" classname="checkout.spec.js" time="3.832">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:40.332Z - Navigating to login page
+[STEP]  2026-07-09T01:34:41.419Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:41.835Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:41.952Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:42.023Z - Navigating to cart
+[STEP]  2026-07-09T01:34:42.141Z - Proceeding to checkout
+[STEP]  2026-07-09T01:34:42.253Z - Filling checkout details for  Kumar
+[STEP]  2026-07-09T01:34:42.388Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › order summary shows correct items and consistent totals" classname="checkout.spec.js" time="4.492">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:43.007Z - Navigating to login page
+[STEP]  2026-07-09T01:34:44.157Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:44.678Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:44.771Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:44.864Z - Navigating to cart
+[STEP]  2026-07-09T01:34:44.935Z - Proceeding to checkout
+[STEP]  2026-07-09T01:34:45.047Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:34:45.165Z - Continuing to checkout overview
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout › complete checkout shows confirmation message" classname="checkout.spec.js" time="3.981">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:44.005Z - Navigating to login page
+[STEP]  2026-07-09T01:34:45.197Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:45.848Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:45.931Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:46.009Z - Navigating to cart
+[STEP]  2026-07-09T01:34:46.122Z - Proceeding to checkout
+[STEP]  2026-07-09T01:34:46.211Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:34:46.332Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:34:46.421Z - Finishing checkout
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="endToEnd.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="edge" tests="1" failures="0" skipped="0" time="5.247" errors="0">
+<testcase name="End-to-End purchase flow › login, add multiple products, checkout, verify success, logout @e2e @smoke" classname="endToEnd.spec.js" time="5.247">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:47.361Z - Navigating to login page
+[STEP]  2026-07-09T01:34:48.320Z - Logging in with username: "standard_user"
+[PASS]  2026-07-09T01:34:49.002Z - Logged in successfully
+[STEP]  2026-07-09T01:34:49.002Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:34:49.100Z - Adding product to cart: Sauce Labs Bike Light
+[STEP]  2026-07-09T01:34:49.180Z - Adding product to cart: Sauce Labs Bolt T-Shirt
+[PASS]  2026-07-09T01:34:49.267Z - Added 3 products to cart
+[STEP]  2026-07-09T01:34:49.267Z - Navigating to cart
+[STEP]  2026-07-09T01:34:49.410Z - Proceeding to checkout
+[STEP]  2026-07-09T01:34:49.495Z - Filling checkout details for Raj Kumar
+[STEP]  2026-07-09T01:34:49.656Z - Continuing to checkout overview
+[STEP]  2026-07-09T01:34:49.795Z - Finishing checkout
+[PASS]  2026-07-09T01:34:49.977Z - Order completed successfully
+[STEP]  2026-07-09T01:34:50.071Z - Logging out
+[PASS]  2026-07-09T01:34:51.199Z - Logged out successfully
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="inventory.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="edge" tests="8" failures="0" skipped="0" time="28.608" errors="0">
+<testcase name="Inventory › product list is displayed with expected items @smoke" classname="inventory.spec.js" time="3.482">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:48.116Z - Navigating to login page
+[STEP]  2026-07-09T01:34:49.015Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name A to Z" classname="inventory.spec.js" time="3.613">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:51.841Z - Navigating to login page
+[STEP]  2026-07-09T01:34:52.960Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:53.615Z - Sorting products by: az
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by name Z to A" classname="inventory.spec.js" time="3.481">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:53.042Z - Navigating to login page
+[STEP]  2026-07-09T01:34:54.183Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:54.694Z - Sorting products by: za
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price low to high" classname="inventory.spec.js" time="3.685">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:55.557Z - Navigating to login page
+[STEP]  2026-07-09T01:34:56.695Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:57.295Z - Sorting products by: lohi
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › sort products by price high to low" classname="inventory.spec.js" time="3.513">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:56.544Z - Navigating to login page
+[STEP]  2026-07-09T01:34:57.720Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:34:58.222Z - Sorting products by: hilo
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add a product to the cart updates the cart badge" classname="inventory.spec.js" time="3.452">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:34:59.207Z - Navigating to login page
+[STEP]  2026-07-09T01:35:00.338Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:35:01.150Z - Adding product to cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › add multiple products to the cart updates badge count" classname="inventory.spec.js" time="3.492">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:00.237Z - Navigating to login page
+[STEP]  2026-07-09T01:35:01.185Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:35:01.717Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:35:01.765Z - Adding product to cart: Sauce Labs Bike Light
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory › remove a product from the cart via inventory page" classname="inventory.spec.js" time="3.89">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:02.884Z - Navigating to login page
+[STEP]  2026-07-09T01:35:04.083Z - Logging in with username: "standard_user"
+[STEP]  2026-07-09T01:35:04.662Z - Adding product to cart: Sauce Labs Backpack
+[STEP]  2026-07-09T01:35:04.771Z - Removing product from cart: Sauce Labs Backpack
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-07-09T01:30:48.187Z" hostname="edge" tests="5" failures="0" skipped="0" time="16.119" errors="0">
+<testcase name="Login › valid login navigates to the inventory page @smoke" classname="login.spec.js" time="3.949">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:03.895Z - Navigating to login page
+[STEP]  2026-07-09T01:35:05.179Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › invalid login shows an error message" classname="login.spec.js" time="3.077">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:06.897Z - Navigating to login page
+[STEP]  2026-07-09T01:35:08.164Z - Logging in with username: "invalid_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › locked out user cannot log in" classname="login.spec.js" time="2.974">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:08.027Z - Navigating to login page
+[STEP]  2026-07-09T01:35:08.926Z - Logging in with username: "locked_out_user"
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty username shows required error" classname="login.spec.js" time="3.156">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:10.040Z - Navigating to login page
+[STEP]  2026-07-09T01:35:11.214Z - Logging in with username: ""
+]]>
+</system-out>
+</testcase>
+<testcase name="Login › empty password shows required error" classname="login.spec.js" time="2.963">
+<system-out>
+<![CDATA[[STEP]  2026-07-09T01:35:10.995Z - Navigating to login page
+[STEP]  2026-07-09T01:35:12.052Z - Logging in with username: "standard_user"
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
